@@ -1,1 +1,6 @@
 hola
+
+Tareas:
+1. hacer branch y cambios en main para concurso antes de la primera semana de enero.
+2. avisar a Sara cuando este listo para hacer pull request.
+3. Llenar anexo 1 (en paralelo)
